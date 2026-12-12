@@ -1,0 +1,10 @@
+services:
+  node-app:
+    container_name: conteneur_app_dev
+    build:
+      context: .
+      target: development
+    volumes:
+      - .:/app:ro
+    environment:
+      - NODE_ENV=development
